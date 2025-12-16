@@ -1,18 +1,16 @@
-# Mood Tracker App
+# My To Do List App
 
-- Es una aplicación para dispositivos móviles hecha en MIT App Inventor que grafica el estado de ánimo que vaya introduciendo el usuario mediante el uso de los botones Happy, Angry y Sad.
+- Es una aplicación para dispositivos móviles hecha en MIT App Inventor mediante la cual el usuario puede generar una lista de tareas por hacer. 
 
 <p align="center">
   <img src="img/1.jpg" width="250">
 </p>
 
 
-La gráficación de los estados de ánimo se realiza con una gráfica de barras y una gráfica de pay.
+Permitiéndole agregar una tarea, eliminarla o incluso eliminar todas las tareas de la lista.
 
 <p align="center">
   <img src="img/2.jpg" width="250">
 </p>
 
-Además cuenta con un botón de reset por si se desea volver a iniciar los datos desde cero.
-
-Para su uso basta con que el usuario descargue en su dispositivo móvil (con sistema operativo Android): MoodTracker_template.apk
+Para su uso basta con que el usuario descargue en su dispositivo móvil (con sistema operativo Android): ToDoListApp.apk
